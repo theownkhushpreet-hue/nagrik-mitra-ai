@@ -13,7 +13,9 @@ Project owner: Khushpreet Singh
 - Searchable starter directory linking to official government portals
 - General document preparation checklist
 - Farmer notebook for manually recording crop expenses (saved in the current browser)
-- Student progress page for manually recording marks
+- Student progress dashboard with subject averages, a performance graph and local parent-summary preview
+- Personal reminders for applications, appointments and important dates
+- Document expiry tracker with due-soon and expired status indicators
 - Manual expense records; no bank connection or payment capability
 
 ## Run locally
@@ -36,7 +38,7 @@ npm run preview
 
 ## Important limitations
 
-This is a frontend demonstration. Login and registration do not create real accounts. Farmer expense records are stored in browser local storage; student marks are currently held in page state. No data is sent to a server. The service directory is a starter list, not a complete or official eligibility database. Scheme eligibility and document requirements must be confirmed on the relevant official portal.
+This is a frontend demonstration. Login and registration do not create real accounts. Farmer expenses and harvest income, student marks, reminders and document expiry dates are stored in this browser using local storage. Parent view is a same-device summary only. Reminder records do not trigger push notifications, SMS or emails. No data is sent to a server. The service directory is a starter list, not a complete or official eligibility database. Scheme eligibility and document requirements must be confirmed on the relevant official portal.
 
 Do not enter passwords you use elsewhere, bank credentials, Aadhaar details or sensitive documents into this demo.
 
