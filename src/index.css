@@ -38,3 +38,10 @@
 .bar-track{height:9px;background:#eee9df;overflow:hidden;border-radius:10px}
 .bar-fill{height:100%;background:#8a9e7d;border-radius:10px;transition:width .3s ease}
 @media(max-width:520px){.student-toolbar{align-items:flex-start;flex-direction:column}.bar-row{grid-template-columns:95px 1fr 35px;gap:8px}}
+
+
+.reminder-done{text-decoration:line-through;color:#969b9b!important}
+.status-button{border:1px solid #d9d0c1;background:#f7f4ed;color:#66715f;padding:7px 10px;font-size:9px;white-space:nowrap}
+.expiry-warning{font-size:9px;color:#a34f3e;background:#f8eae5;padding:7px 9px;white-space:nowrap}
+.expiry-ok{font-size:9px;color:#55734e;background:#edf1e8;padding:7px 9px;white-space:nowrap}
+@media(max-width:520px){.record-row{gap:8px;flex-wrap:wrap}.record-row>div{min-width:45%}.status-button,.expiry-warning,.expiry-ok{margin-left:auto}}
