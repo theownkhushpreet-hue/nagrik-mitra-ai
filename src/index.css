@@ -60,3 +60,22 @@
 .entry-form .record-detail-label{grid-column:1/-1}
 @media(max-width:800px){.more-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:520px){.more-grid{grid-template-columns:1fr}.entry-form .record-detail-label{grid-column:auto}.more-language{align-items:flex-start;flex-direction:column}}
+
+
+/* Playful Gen-Z polish: soft glow, glassy surfaces and a subtle custom cursor */
+:root{--accent-lilac:#c8b8f0;--accent-lime:#d9ed9b;--ink:#172b3c}
+html{scroll-behavior:smooth}body{overflow-x:hidden}::selection{background:#d9ed9b;color:#172b3c}
+.cursor-glow{position:fixed;z-index:9999;width:22px;height:22px;border:1.5px solid #a98a58;border-radius:50%;pointer-events:none;transform:translate(-50%,-50%);opacity:0;transition:opacity .18s ease,width .18s ease,height .18s ease,background .18s ease;mix-blend-mode:multiply}
+.cursor-glow.visible{opacity:.72}
+@media(hover:hover) and (pointer:fine){a:hover~.cursor-glow,button:hover~.cursor-glow{width:34px;height:34px;background:#d9ed9b55}}
+.hero h1 em{background:linear-gradient(100deg,#aa8956 5%,#9276c4 55%,#aa8956 95%);background-clip:text;-webkit-background-clip:text;color:transparent}
+.feature-card,.tool-card,.service-card,.checklist-card,.entry-form,.more-tool-card{transition:transform .24s cubic-bezier(.2,.8,.2,1),box-shadow .24s ease,border-color .24s ease}
+.feature-card:hover,.tool-card:hover,.more-tool-card:hover{transform:translateY(-5px) rotate(-.25deg);box-shadow:0 18px 38px #17253612;border-color:#c8b8f0}
+.primary-btn{border-radius:999px;transition:transform .2s ease,box-shadow .2s ease,background .2s ease}
+.primary-btn:hover{transform:translateY(-3px) scale(1.015);box-shadow:0 12px 28px #172b3c25}
+.nav-login,.filter-row button,.parent-toggle,.status-button{border-radius:999px;transition:transform .18s ease,border-color .18s ease}
+.nav-login:hover,.filter-row button:hover,.parent-toggle:hover,.status-button:hover{transform:translateY(-2px);border-color:#bba6df}
+.art-card{backdrop-filter:blur(12px);border-radius:16px;animation:floaty 5s ease-in-out infinite}.card-bottom{animation-delay:-2.5s}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@media(hover:none),(pointer:coarse){.cursor-glow{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.cursor-glow{display:none}}
