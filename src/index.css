@@ -45,3 +45,18 @@
 .expiry-warning{font-size:9px;color:#a34f3e;background:#f8eae5;padding:7px 9px;white-space:nowrap}
 .expiry-ok{font-size:9px;color:#55734e;background:#edf1e8;padding:7px 9px;white-space:nowrap}
 @media(max-width:520px){.record-row{gap:8px;flex-wrap:wrap}.record-row>div{min-width:45%}.status-button,.expiry-warning,.expiry-ok{margin-left:auto}}
+
+
+.more-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0}
+.more-tool-card{background:#fffdf8;border:1px solid #e8e2d8;padding:19px}
+.more-tool-card h3{font-size:14px;margin:10px 0 7px;color:#263c4d}
+.more-tool-card p,.more-tool-card small{font-size:10px;line-height:1.7;color:#7d858c;display:block}
+.more-tool-card small{padding-top:6px;color:#9a6a45}
+.more-language{display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:#fffdf8;border:1px solid #e8e2d8;padding:13px 16px;margin:18px 0}
+.more-language label{font-size:10px;font-weight:700;color:#56636d}
+.more-language select{padding:8px 12px;border:1px solid #ded8cd;background:#fff;color:#344553;font-size:10px}
+.more-language small{font-size:9px;color:#899198}
+.record-detail-label textarea{display:block;width:100%;min-height:76px;resize:vertical;margin-top:8px;padding:12px;border:1px solid #ded8cd;background:#fff;font:inherit;font-size:11px}
+.entry-form .record-detail-label{grid-column:1/-1}
+@media(max-width:800px){.more-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.more-grid{grid-template-columns:1fr}.entry-form .record-detail-label{grid-column:auto}.more-language{align-items:flex-start;flex-direction:column}}
