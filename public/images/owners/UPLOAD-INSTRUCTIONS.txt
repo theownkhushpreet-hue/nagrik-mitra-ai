@@ -1,0 +1,1 @@
+Upload all nine WEBP files to public/images/owners/ in theownkhushpreet-hue/nagrik-mitra-ai on the main branch.
