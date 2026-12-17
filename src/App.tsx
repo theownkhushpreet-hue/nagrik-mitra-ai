@@ -1,4 +1,5 @@
-import { FormEvent, useMemo, useState } from "react";
+import { useMemo, useState } from "react";
+import type { FormEvent } from "react";
 import { ArrowRight, ArrowUpRight, BadgeCheck, BookOpen, BriefcaseBusiness, ChevronRight, CircleHelp, FileCheck2, GraduationCap, Landmark, Leaf, Menu, Search, ShieldCheck, Sparkles, Sprout, Users, Wallet, Plus, Trash2, Home, LogOut } from "lucide-react";
 
 type Screen = "welcome" | "auth" | "onboarding" | "dashboard";
