@@ -22,3 +22,19 @@
 .scheme-select{display:flex;flex-direction:column;gap:8px;max-width:420px;margin:18px 0;color:#56636d;font-size:11px;font-weight:700}
 .scheme-select select{padding:12px;border:1px solid #ded8cd;background:#fffdf8;color:#344553;font:inherit;border-radius:2px}
 .profit-positive{color:#47734d!important}.profit-negative{color:#a24d40!important}
+
+
+.student-toolbar{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:15px 18px;background:#fffdf8;border:1px solid #e8e2d8;margin:18px 0}
+.student-toolbar p{font-size:10px;color:#879097;margin:7px 0 0}
+.parent-toggle{display:inline-flex;align-items:center;gap:8px;padding:10px 13px;border:1px solid #d9d0c1;background:#fff;color:#586772;font-size:10px;cursor:pointer;white-space:nowrap}
+.parent-toggle.active{background:#172b3c;color:#fff;border-color:#172b3c}
+.parent-summary{padding:20px 22px;background:#f3f0e7;border-left:3px solid #a98a58;margin:14px 0}
+.parent-summary h3{font-family:'Playfair Display',serif;font-size:20px;font-weight:500;margin:9px 0}
+.parent-summary p{font-size:11px;line-height:1.7;color:#586772}
+.parent-summary small{font-size:9px;color:#8a8f90}
+.progress-chart{padding:19px 20px;background:#fffdf8;border:1px solid #e8e2d8;margin:20px 0}
+.bar-row{display:grid;grid-template-columns:145px 1fr 42px;align-items:center;gap:12px;margin:16px 0;font-size:10px;color:#65717a}
+.bar-row b{text-align:right;color:#3d5946}
+.bar-track{height:9px;background:#eee9df;overflow:hidden;border-radius:10px}
+.bar-fill{height:100%;background:#8a9e7d;border-radius:10px;transition:width .3s ease}
+@media(max-width:520px){.student-toolbar{align-items:flex-start;flex-direction:column}.bar-row{grid-template-columns:95px 1fr 35px;gap:8px}}
