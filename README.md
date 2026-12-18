@@ -21,6 +21,16 @@ Project owner: Khushpreet Singh
 - Language preference selector for English, Hindi and Punjabi (translation coverage is still partial)
 - Manual expense records; no bank connection or payment capability
 
+## Cloud setup (required for multi-device sync and share links)
+
+1. Create a Supabase project.
+2. Open the Supabase SQL Editor and run `supabase/schema.sql`.
+3. Add the project URL and anon/public key to your deployment environment as `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` (see `.env.example`). For local development, create a `.env` file with those values.
+4. In Supabase Authentication, configure the allowed site URL and redirect URLs for your deployed app. Keep email confirmation enabled for real accounts.
+5. Redeploy the Vite app. Users can then register/sign in; their workspace data syncs to their account across devices.
+
+Never put a Supabase service-role key in frontend environment variables. Only use the anon/public key; row-level security protects each workspace. Shared reports are explicit read-only snapshots with unguessable UUID links. Anyone who receives a share link can view that snapshot. Owners can revoke a link by deleting its row from `report_shares` in the Supabase dashboard.
+
 ## Run locally
 
 Requirements: Node.js 20 or newer and npm.
@@ -41,7 +51,7 @@ npm run preview
 
 ## Important limitations
 
-This is a frontend demonstration. Login and registration do not create real accounts. Farmer expenses and harvest income, student marks, reminders and document expiry dates are stored in this browser using local storage. Parent view is a same-device summary only. Reminder records do not trigger push notifications, SMS or emails. More-tools entries are saved locally; complaints are not sent to authorities, receipt notes are manual (no OCR), document index stores metadata only (no private file upload), investment entries are not connected to a bank or broker, and the language selector saves a preference but does not yet translate every screen. The expense outlier check is a basic average-based flag, not a fraud detector. No data is sent to a server. The service directory is a starter list, not a complete or official eligibility database. Scheme eligibility and document requirements must be confirmed on the relevant official portal.
+When Supabase credentials are configured and the SQL schema is installed, authentication and cloud workspace sync are enabled. Without those credentials, the app remains in local demo mode. Records are also cached in this browser for offline continuity. Parent view is a same-device summary only. Reminder records do not trigger push notifications, SMS or emails. More-tools entries are saved locally; complaints are not sent to authorities, receipt notes are manual (no OCR), document index stores metadata only (no private file upload), investment entries are not connected to a bank or broker, and the language selector saves a preference but does not yet translate every screen. The expense outlier check is a basic average-based flag, not a fraud detector. Only the configured workspace data is sent to the user's Supabase project. The service directory is a starter list, not a complete or official eligibility database. Scheme eligibility and document requirements must be confirmed on the relevant official portal.
 
 Do not enter passwords you use elsewhere, bank credentials, Aadhaar details or sensitive documents into this demo.
 
@@ -52,4 +62,4 @@ The repository is structured for GitHub-connected deployments such as Vercel. Co
 - Build command: `npm run build`
 - Output directory: `dist`
 
-A backend, secure authentication and privacy-reviewed document processing must be added before collecting real user data.
+Do not collect sensitive identity documents or financial credentials in this demonstration. Review privacy, retention and access controls before using it with real-world users.
