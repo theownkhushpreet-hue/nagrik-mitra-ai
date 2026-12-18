@@ -1,7 +1,8 @@
 import { createClient } from "@supabase/supabase-js";
 
-const url = import.meta.env.VITE_SUPABASE_URL as string | undefined;
-const anonKey = import.meta.env.VITE_SUPABASE_ANON_KEY as string | undefined;
+const env = (import.meta as ImportMeta & { env: Record<string, string | undefined> }).env;
+const url = env.VITE_SUPABASE_URL;
+const anonKey = env.VITE_SUPABASE_ANON_KEY;
 
 // The app remains usable in local demo mode until cloud credentials are configured.
 export const supabase = url && anonKey ? createClient(url, anonKey, {
