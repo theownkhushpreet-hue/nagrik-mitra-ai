@@ -12,6 +12,9 @@ An AI-powered citizen assistance platform, built with React, TypeScript and Vite
 - General document preparation checklist
 - Farmer notebook for manually recording crop expenses and harvest income
 - Student progress dashboard with subject averages and a performance graph
+- News portal with category filters, searchable sample stories and official-source links (demo content; not a live news feed)
+- Family achievements wall with member names, categories, dates, descriptions and optional photo URLs
+- Demo data loader seeds both new sections without duplicating existing sample records
 - Personal reminders and document expiry tracker
 - More-tools workspace with complaint, attendance, bill, scheduler, queue, inventory, receipt, document metadata and workflow records
 - Universal search, recent activity and a basic crop-expense outlier flag
@@ -47,7 +50,7 @@ Attach the downloaded file to WhatsApp, email or another sharing app. The report
 
 ## Important limitations
 
-This is a local demo. Sign-in is a local navigation flow, not secure authentication. Workspace records are stored in the current browser and are not backed up or synced across devices. Clearing browser storage can remove the records. Parent view is a same-device summary only. Reminders do not trigger push notifications, SMS or emails. Complaints are not submitted to authorities; receipt notes are manual (no OCR); document index stores metadata only; investment entries are not connected to a bank or broker. The language selector saves a preference but does not translate every screen. The expense outlier check is a basic average-based flag, not a fraud detector. The service directory is a starter list, not an official eligibility database. Confirm scheme details on the relevant official portal.
+This is a local demo. The News Portal currently displays illustrative sample stories and does not fetch or verify live news. Sign-in is a local navigation flow, not secure authentication. Workspace records are stored in the current browser and are not backed up or synced across devices. Clearing browser storage can remove the records. Parent view is a same-device summary only. Reminders do not trigger push notifications, SMS or emails. Complaints are not submitted to authorities; receipt notes are manual (no OCR); document index stores metadata only; investment entries are not connected to a bank or broker. The language selector saves a preference but does not translate every screen. The expense outlier check is a basic average-based flag, not a fraud detector. The service directory is a starter list, not an official eligibility database. Confirm scheme details on the relevant official portal.
 
 Do not enter passwords you use elsewhere, bank credentials, Aadhaar details or sensitive documents into this demo.
 
