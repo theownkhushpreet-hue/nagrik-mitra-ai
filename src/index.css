@@ -210,3 +210,54 @@ footer{background:#080d18;border-color:#ffffff18;color:#9eacc2}footer .brand{col
 /* Cloud sync and shareable report views */
 .report-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:24px 0}.report-actions article{padding:25px;border:1px solid #34445f;border-radius:18px;background:linear-gradient(145deg,#152238,#0d1728);color:#edf5ff}.report-actions article>svg{color:#a3f7d5}.report-actions h2{font:500 23px 'Playfair Display',serif;margin:14px 0 8px;color:#f4f7ff}.report-actions p{font-size:11px;line-height:1.8;color:#a9b8ce;min-height:58px}.report-actions small{display:block;color:#f2c58c;font-size:9px;margin-top:12px}.share-link-box{display:flex;gap:7px;margin-top:15px}.share-link-box input{min-width:0;flex:1;background:#091321;border:1px solid #40516d;border-radius:8px;padding:9px;color:#c8d7e9;font-size:10px}.share-link-box button{display:flex;align-items:center;gap:6px;background:#a3f7d7;color:#071522;border:0;border-radius:8px;padding:8px 11px;font-size:10px;font-weight:800;cursor:pointer}.shared-report-page{min-height:100vh;padding:30px max(5vw,20px);background:radial-gradient(ellipse at 20% 0%,#39236c55,transparent 45%),#080d18;color:#edf5ff}.shared-report-head{max-width:1000px;margin:0 auto 35px;display:flex;justify-content:space-between;align-items:center;gap:15px}.shared-report-head>span{font-size:9px;letter-spacing:1.6px;color:#a3f7d5}.shared-report-card{max-width:1000px;margin:auto;padding:clamp(20px,4vw,42px);border:1px solid #34445f;border-radius:22px;background:#101a2c;box-shadow:0 28px 90px #0006}.shared-report-card h1{font:500 clamp(30px,5vw,48px) 'Playfair Display',serif;margin:14px 0;color:#f5f8ff}.shared-report-card>p{color:#9eafc6;font-size:11px;line-height:1.8}.shared-report-card h2{font:500 22px 'Playfair Display',serif;color:#a3f7d5;margin:26px 0 12px}.shared-report-card .overview-stats{margin:25px 0}.shared-report-card .overview-stats>div{background:#0b1526;border:1px solid #34445f;border-radius:12px;padding:15px}.shared-report-card .overview-stats span{color:#91a2bb}.shared-report-card .overview-stats b{color:#f3f7ff}.shared-report-card .record-row{background:#0b1526;border:1px solid #34445f;border-radius:9px;margin:7px 0;padding:12px;color:#edf5ff}.shared-report-card .record-row small{color:#91a2bb}
 @media(max-width:700px){.report-actions{grid-template-columns:1fr}.report-actions p{min-height:0}.shared-report-head{align-items:flex-start;flex-direction:column}.shared-report-card .overview-stats{grid-template-columns:1fr 1fr}}
+
+
+/* News portal and family achievement wall */
+.news-toolbar{display:grid;gap:13px;margin:24px 0 16px}
+.news-toolbar .dash-search{margin:0;background:#0b1526;border-color:#34445f}
+.news-toolbar .dash-search input{background:transparent;color:#edf5ff}
+.news-categories{display:flex;gap:8px;flex-wrap:wrap}
+.news-categories button{border:1px solid #34445f;background:#101a2c;color:#a9b8ce;border-radius:30px;padding:8px 14px;font-size:10px;font-weight:750;cursor:pointer;transition:.2s}
+.news-categories button:hover,.news-categories button.active{background:#a3f7d7;border-color:#a3f7d7;color:#081522}
+.news-demo-note{display:flex;align-items:flex-start;gap:11px;padding:13px 15px;margin:15px 0 20px;border:1px solid #6c5a37;background:#292316;border-radius:12px;color:#e9d8b5;font-size:10px;line-height:1.7}
+.news-demo-note svg{flex-shrink:0;color:#f2c58c;margin-top:2px}
+.news-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.news-card{min-width:0;overflow:hidden;border:1px solid #2d3d57;border-radius:17px;background:linear-gradient(150deg,#142239,#0c1728);color:#edf5ff;transition:transform .25s,border-color .25s}
+.news-card:hover{transform:translateY(-3px);border-color:#7185a6}
+.news-image{height:190px;position:relative;overflow:hidden;background:#1b2940}
+.news-image:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(0deg,#08111fbb,transparent)}
+.news-image img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.news-card:hover .news-image img{transform:scale(1.04)}
+.news-image>span{position:absolute;z-index:1;left:13px;bottom:12px;border:1px solid #ffffff55;background:#0a1424d9;color:#a3f7d7;border-radius:20px;padding:6px 10px;font-size:8px;letter-spacing:1px;text-transform:uppercase;font-weight:800}
+.news-card-body{padding:17px 18px 19px}
+.news-meta{font-size:9px;color:#a3f7d7;letter-spacing:.4px}
+.news-meta span{color:#899ab3}
+.news-card h2{font:500 21px/1.25 'Playfair Display',serif;color:#f3f7ff;margin:12px 0 9px}
+.news-card p{font-size:10px;line-height:1.8;color:#a9b8ce;min-height:56px;margin:0 0 15px}
+.news-card a{display:inline-flex;align-items:center;gap:7px;color:#a3f7d7;text-decoration:none;font-size:10px;font-weight:800}
+.news-card a:hover{text-decoration:underline}
+.family-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:24px 0}
+.family-stats>div{padding:17px 18px;border:1px solid #34445f;border-radius:13px;background:linear-gradient(145deg,#152238,#0d1728)}
+.family-stats span,.family-stats b{display:block}
+.family-stats span{font-size:8px;letter-spacing:1.2px;color:#91a2bb;font-weight:800}
+.family-stats b{font:500 27px 'Playfair Display',serif;color:#a3f7d7;margin-top:7px}
+.family-entry{grid-template-columns:repeat(2,minmax(0,1fr))}
+.family-entry h3,.family-entry button{grid-column:1/-1}
+.family-entry .family-description,.family-entry .family-image-field{grid-column:1/-1}
+.family-entry textarea{min-height:78px;resize:vertical}
+.family-wall-heading{margin-top:34px}
+.family-wall{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.family-card{min-width:0;overflow:hidden;border:1px solid #34445f;border-radius:17px;background:linear-gradient(150deg,#142239,#0c1728);color:#edf5ff}
+.family-card-image{height:190px;background:#1b2940;overflow:hidden}
+.family-card-image img{width:100%;height:100%;object-fit:cover;display:block}
+.family-card-content{padding:17px 18px}
+.family-category{display:inline-block;border:1px solid #4a5871;border-radius:20px;padding:5px 9px;color:#a3f7d7;font-size:8px;font-weight:800;letter-spacing:1px;text-transform:uppercase}
+.family-card-date{float:right;color:#8fa0b8;font-size:9px;padding-top:6px}
+.family-card h3{font:500 21px/1.25 'Playfair Display',serif;color:#f3f7ff;margin:14px 0 8px}
+.family-card p{font-size:10px;line-height:1.8;color:#a9b8ce;min-height:36px}
+.family-card-footer{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #34445f;padding-top:13px;margin-top:15px}
+.family-card-footer>b{display:flex;align-items:center;gap:9px;font-size:10px;color:#dce7f7}
+.family-avatar{display:grid;place-items:center;width:29px;height:29px;border-radius:50%;background:linear-gradient(135deg,#a3f7d7,#8b5cf6);color:#081522;font-size:11px;font-weight:900}
+.family-card-footer button{display:grid;place-items:center;width:31px;height:31px;border:1px solid #465674;border-radius:8px;background:#0b1526;color:#f0a3ad;cursor:pointer}
+@media(max-width:700px){.news-grid,.family-wall{grid-template-columns:1fr}.news-image,.family-card-image{height:175px}.family-entry{grid-template-columns:1fr}.family-entry h3,.family-entry button,.family-entry .family-description,.family-entry .family-image-field{grid-column:auto}.family-stats{grid-template-columns:1fr 1fr}.family-stats>div:last-child{grid-column:1/-1}}
+@media(max-width:520px){.news-card-body,.family-card-content{padding:15px}.news-card h2,.family-card h3{font-size:19px}.family-stats{gap:8px}.family-stats>div{padding:13px}}
